@@ -1,0 +1,17 @@
+node_modules/
+.env
+*.env
+reports/*.json
+reports/*.html
+reports/html/
+reports/playwright-report/
+test-results/
+playwright-report/
+blob-report/
+screenshots/
+videos/
+traces/
+*.png
+*.webm
+*.zip
+*.log

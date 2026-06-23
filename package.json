@@ -1,0 +1,31 @@
+{
+  "name": "kata-semisenior-qa-jsbr",
+  "version": "1.0.0",
+  "description": "Automatizacion API y UI para Contact List App con Playwright, Cucumber y JavaScript.",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20 <25"
+  },
+  "scripts": {
+    "test:api": "cucumber-js --profile api",
+    "test:ui": "cucumber-js --profile ui",
+    "test:all": "cucumber-js --profile default",
+    "test:report": "node scripts/generate-report.js"
+  },
+  "keywords": [
+    "qa",
+    "playwright",
+    "cucumber",
+    "gherkin",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.2.0",
+    "@playwright/test": "^1.53.1",
+    "dotenv": "^16.4.7",
+    "multiple-cucumber-html-reporter": "^3.9.2",
+    "playwright": "^1.53.1"
+  }
+}
